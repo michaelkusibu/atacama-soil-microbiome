@@ -1,0 +1,13 @@
+depth,transect,samples,sites,spearman_rho
+100,Pooled,46,16,0.41060
+100,Baquedano,20,6,0.25714
+100,Yungay,26,10,0.55152
+150,Pooled,45,15,0.40929
+150,Baquedano,19,5,0.30000
+150,Yungay,26,10,0.50303
+200,Pooled,41,15,0.31993
+200,Baquedano,17,5,0.30000
+200,Yungay,24,10,0.51515
+250,Pooled,39,15,0.26095
+250,Baquedano,15,5,-0.10000
+250,Yungay,24,10,0.46667
